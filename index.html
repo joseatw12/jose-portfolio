@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jose Ardila | Developer Portfolio</title>
+  <title>Jose Quintero | Developer Portfolio</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
     body {
@@ -36,6 +36,14 @@
       padding: 2rem;
       max-width: 960px;
       margin: auto;
+    }
+    h2.section-title {
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+      color: #222;
+      border-bottom: 2px solid #e0e6f0;
+      padding-bottom: 0.5rem;
     }
     .project {
       background: white;
@@ -78,48 +86,96 @@
 </head>
 <body>
   <header>
-    <h1>Jose Ardila</h1>
-    <p>Developer | AI Explorer | Problem Solver</p>
+    <h1>Jose Quintero</h1>
+    <p>Developer · AI/ML Explorer · Problem Solver</p>
     <div class="header-buttons">
       <a href="https://www.linkedin.com/in/joseardilarg" target="_blank">LinkedIn</a>
       <a href="https://github.com/joseatw12" target="_blank">GitHub</a>
     </div>
   </header>
+
   <div class="container">
-    <div class="project">
-      <h3>Toxic Comment Classifier</h3>
-      <p>A real-time classifier that flags offensive language using a custom fine-tuned BERT model. Built with Streamlit and deployed on Hugging Face Spaces.</p>
-      <a href="https://huggingface.co/spaces/jxa1648/toxic-detector" target="_blank">Launch App</a>
-    </div>
+
+    <!-- AI / ML PROJECTS -->
+    <h2 class="section-title">AI & Machine Learning Projects</h2>
 
     <div class="project">
       <h3>Clinical Trial Contract Analyzer</h3>
-      <p>A document analyzer that extracts key clauses from Clinical Trial Agreements using OCR and legal LLMs. Built with Streamlit and PDF tools.</p>
+      <p>
+        A document analyzer that extracts key clauses from Clinical Trial Agreements using OCR and legal LLMs.
+        Built with <strong>Streamlit</strong>, <strong>Hugging Face</strong>, and PDF/OCR tools to summarize long contracts
+        and surface payment, indemnification, and responsibility clauses.
+      </p>
       <a href="https://icrctascanner.streamlit.app/" target="_blank">Launch App</a>
     </div>
 
     <div class="project">
+      <h3>Toxic Comment Classifier</h3>
+      <p>
+        A real-time classifier that flags offensive language using a custom fine-tuned <strong>BERT</strong> model.
+        Built with <strong>Streamlit</strong> and deployed on <strong>Hugging Face Spaces</strong>, designed for
+        cleaning medical and clinical datasets before training downstream models.
+      </p>
+      <a href="https://huggingface.co/spaces/jxa1648/toxic-detector" target="_blank">Launch App</a>
+    </div>
+
+    <div class="project">
       <h3>AI-Powered Data Cleaner</h3>
-      <p>Cleans clinical datasets by removing toxic language using a trained classifier. Integrated into a medical AI pipeline for pre-processing.</p>
+      <p>
+        Pipeline that integrates the toxic comment classifier into a medical AI workflow. Automatically removes or
+        masks harmful language in clinical datasets before modeling, improving data quality and model robustness.
+      </p>
     </div>
 
     <div class="project">
-      <h3>Push-to-Talk Android App</h3>
-      <p>Designed an Android PoC app supporting flashlight toggles and PTT features using custom buttons and voice transmission logic.</p>
+      <h3>Parkinson’s Disease Progression Prediction</h3>
+      <p>
+        Machine learning models that predict cognitive and motor changes in Parkinson’s patients using longitudinal
+        motor and non-motor assessments. Implemented feature engineering, temporal trend analysis, and regression /
+        ensemble models using <strong>Python</strong>, <strong>pandas</strong>, <strong>scikit-learn</strong>, and
+        <strong>TensorFlow</strong>.
+      </p>
     </div>
 
     <div class="project">
-      <h3>Visitor Follow-Up Automation (Church)</h3>
-      <p>Built an automated SharePoint system that assigns group leaders and sends emails/texts to follow up with church visitors dynamically.</p>
+      <h3>UV Index & Vitamin D Exposure Estimator</h3>
+      <p>
+        Web-based tool that estimates recommended sun exposure time based on UV index, skin tone, and environment.
+        Uses live UV data and a Python backend to provide simple daily guidance for vitamin D–oriented sun exposure.
+      </p>
     </div>
 
+    <!-- SYSTEMS & APPS -->
+    <h2 class="section-title">Systems & Applications</h2>
+
+    <div class="project">
+      <h3>Push-to-Talk Android App (PoC)</h3>
+      <p>
+        Prototype Android app for rugged devices that supports push-to-talk behavior and hardware button
+        integration. Includes flashlight toggles and simple voice transmission logic to explore PoC and PTT
+        workflows used in critical communications.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Visitor Follow-Up Automation (WWJD Church)</h3>
+      <p>
+        Automated follow-up system using <strong>SharePoint</strong> and workflow logic that assigns group leaders,
+        tracks attendance, and sends email / text reminders to church visitors. Designed to improve community
+        connection and reduce manual follow-up work.
+      </p>
+    </div>
+
+    <!-- RESUME -->
     <div class="resume-section">
       <h2>📄 Download My Resume</h2>
+      <!-- point this to your actual resume file name -->
       <a class="resume-button" href="resume.pdf" download>Download Resume</a>
     </div>
   </div>
+
   <footer>
-    &copy; 2025 Jose Ardila
+    &copy; 2025 Jose Quintero
   </footer>
 </body>
 </html>
