@@ -6,81 +6,205 @@
   <title>Jose Quintero | Developer Portfolio</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --bg-main: #050506;
+      --bg-card: #111216;
+      --bg-card-alt: #15161b;
+      --accent: #e0d7c3;      /* beige-ish, like your banner text */
+      --accent-soft: #b7ae9a;
+      --text-main: #f5f5f5;
+      --text-muted: #a5a7b3;
+      --border-subtle: #282932;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: 'Inter', sans-serif;
-      background: #f7f9fc;
-      color: #333;
+      background: radial-gradient(circle at top left, #222328 0, #050506 45%, #000000 100%);
+      color: var(--text-main);
       margin: 0;
       padding: 0;
     }
+
     header {
-      background: #4b7bec;
-      color: white;
-      padding: 2rem;
+      color: var(--text-main);
+      padding: 3rem 1.5rem 3.5rem;
       text-align: center;
+      position: relative;
+      overflow: hidden;
+      /* Use your banner image here. Rename the file or adjust the path as needed */
+      background-image: url("banner.jpg"); 
+      background-size: cover;
+      background-position: center;
     }
+
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at left, rgba(0,0,0,0.2), rgba(0,0,0,0.85));
+      z-index: 0;
+    }
+
+    header h1,
+    header p,
     .header-buttons {
-      margin-top: 1rem;
+      position: relative;
+      z-index: 1;
     }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.4rem;
+      letter-spacing: 0.25rem;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    header p {
+      margin-top: 0.75rem;
+      font-size: 1rem;
+      color: var(--accent-soft);
+    }
+
+    .header-buttons {
+      margin-top: 1.5rem;
+    }
+
     .header-buttons a {
       margin: 0 0.5rem;
-      background: white;
-      color: #4b7bec;
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
+      padding: 0.5rem 1.3rem;
+      border-radius: 999px;
       text-decoration: none;
       font-weight: 600;
       display: inline-block;
+      border: 1px solid rgba(224,215,195,0.6);
+      color: var(--accent);
+      background: rgba(0,0,0,0.25);
+      backdrop-filter: blur(4px);
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
     }
+
+    .header-buttons a:hover {
+      background: var(--accent);
+      color: #111;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+    }
+
     .container {
-      padding: 2rem;
+      padding: 2.5rem 1.5rem 3rem;
       max-width: 960px;
       margin: auto;
     }
+
     h2.section-title {
-      margin-top: 2rem;
-      margin-bottom: 1rem;
-      font-size: 1.4rem;
-      color: #222;
-      border-bottom: 2px solid #e0e6f0;
-      padding-bottom: 0.5rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1.25rem;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent-soft);
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 0.6rem;
     }
+
     .project {
-      background: white;
-      border-radius: 12px;
-      padding: 1.5rem;
-      margin-bottom: 1.5rem;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 1.6rem 1.5rem;
+      margin-bottom: 1.6rem;
+      box-shadow: 0 16px 35px rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--border-subtle);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
+
+    .project:nth-of-type(even) {
+      background: var(--bg-card-alt);
+    }
+
+    .project:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+      border-color: rgba(224,215,195,0.5);
+    }
+
     .project h3 {
       margin-top: 0;
-      color: #4b7bec;
+      margin-bottom: 0.4rem;
+      color: var(--accent);
+      font-size: 1.1rem;
     }
+
+    .project p {
+      margin-top: 0.2rem;
+      margin-bottom: 0.75rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
     .project a {
-      color: #4b7bec;
+      color: var(--accent);
       text-decoration: none;
       font-weight: 600;
+      font-size: 0.9rem;
+      border-bottom: 1px solid rgba(224,215,195,0.4);
+      padding-bottom: 2px;
+      transition: color 0.18s ease, border-color 0.18s ease;
     }
+
+    .project a:hover {
+      color: #fff;
+      border-color: #fff;
+    }
+
     .resume-section {
       text-align: center;
-      margin-top: 3rem;
+      margin-top: 3.2rem;
     }
-    .resume-button {
-      background: #4b7bec;
-      color: white;
-      padding: 0.75rem 1.5rem;
-      border: none;
-      border-radius: 8px;
+
+    .resume-section h2 {
+      margin-bottom: 1rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
       font-size: 1rem;
+    }
+
+    .resume-button {
+      background: transparent;
+      color: var(--accent);
+      padding: 0.8rem 1.8rem;
+      border-radius: 999px;
+      border: 1px solid rgba(224,215,195,0.8);
+      font-size: 0.95rem;
       cursor: pointer;
       text-decoration: none;
       font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: all 0.2s ease;
     }
+
+    .resume-button:hover {
+      background: var(--accent);
+      color: #111;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      transform: translateY(-1px);
+    }
+
     footer {
       text-align: center;
-      padding: 2rem;
-      font-size: 0.9rem;
-      color: #666;
+      padding: 1.8rem 1rem 2.4rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-subtle);
+      background: #050507;
     }
   </style>
 </head>
@@ -110,29 +234,11 @@
     </div>
 
     <div class="project">
-      <h3>Toxic Comment Classifier</h3>
-      <p>
-        A real-time classifier that flags offensive language using a custom fine-tuned <strong>BERT</strong> model.
-        Built with <strong>Streamlit</strong> and deployed on <strong>Hugging Face Spaces</strong>, designed for
-        cleaning medical and clinical datasets before training downstream models.
-      </p>
-      <a href="https://huggingface.co/spaces/jxa1648/toxic-detector" target="_blank">Launch App</a>
-    </div>
-
-    <div class="project">
-      <h3>AI-Powered Data Cleaner</h3>
-      <p>
-        Pipeline that integrates the toxic comment classifier into a medical AI workflow. Automatically removes or
-        masks harmful language in clinical datasets before modeling, improving data quality and model robustness.
-      </p>
-    </div>
-
-    <div class="project">
       <h3>Parkinson’s Disease Progression Prediction</h3>
       <p>
         Machine learning models that predict cognitive and motor changes in Parkinson’s patients using longitudinal
         motor and non-motor assessments. Implemented feature engineering, temporal trend analysis, and regression /
-        ensemble models using <strong>Python</strong>, <strong>pandas</strong>, <strong>scikit-learn</strong>, and
+        ensemble models using <strong>Python</strong>, <strong>Pandas</strong>, <strong>scikit-learn</strong>, and
         <strong>TensorFlow</strong>.
       </p>
     </div>
