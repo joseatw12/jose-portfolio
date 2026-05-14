@@ -206,6 +206,22 @@
       border-top: 1px solid var(--border-subtle);
       background: #050507;
     }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .tag {
+      background: var(--bg-card-alt);
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
   </style>
 </head>
 <body>
@@ -224,16 +240,6 @@
     <h2 class="section-title">AI & Machine Learning Projects</h2>
 
     <div class="project">
-      <h3>Clinical Trial Contract Analyzer</h3>
-      <p>
-        A document analyzer that extracts key clauses from Clinical Trial Agreements using OCR and legal LLMs.
-        Built with <strong>Streamlit</strong>, <strong>Hugging Face</strong>, and PDF/OCR tools to summarize long contracts
-        and surface payment, indemnification, and responsibility clauses.
-      </p>
-      <a href="https://icrctascanner.streamlit.app/" target="_blank">Launch App</a>
-    </div>
-
-    <div class="project">
       <h3>Parkinson’s Disease Progression Prediction</h3>
       <p>
         Machine learning models that predict cognitive and motor changes in Parkinson’s patients using longitudinal
@@ -249,6 +255,56 @@
         Web-based tool that estimates recommended sun exposure time based on UV index, skin tone, and environment.
         Uses live UV data and a Python backend to provide simple daily guidance for vitamin D–oriented sun exposure.
       </p>
+    </div>
+
+    <div class="project">
+      <h3>RAG Pipeline Evaluation Framework</h3>
+      <p>
+        Built a Retrieval-Augmented Generation evaluation pipeline using RAGAS and DeepEval frameworks. Developed
+        sentence embedding workflows in PyTorch, benchmarked retrieval quality, and presented findings on AI guardrail
+        legislation for the Frost Institute for Data Science &amp; Computing at the University of Miami.
+      </p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">RAGAS</span>
+        <span class="tag">DeepEval</span>
+        <span class="tag">HuggingFace</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>Neuralink Signal Processing Challenge</h3>
+      <p>
+        Reconstructed handwritten text from neural mouse-velocity signal data as part of a Neuralink Software
+        Engineering coding challenge. Involved time-series processing, signal decoding, and hidden Unicode trap
+        detection in raw challenge files.
+      </p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Signal Processing</span>
+        <span class="tag">NumPy</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>CTA Analyzer — Clinical Trial Agreement Intelligence Platform</h3>
+      <p>
+        A full-stack web app that helps clinical research sites analyze Clinical Trial Agreements and budget
+        spreadsheets before signing with pharmaceutical sponsors. Upload a CTA PDF and a budget Excel file →
+        six-module AI-powered analysis runs automatically → generates a negotiation memo as a downloadable PDF
+        that site staff use when countering sponsor proposals. Originally built with Gemini, migrated to Claude
+        after quota exhaustion. Features clause extraction, budget normalization, gap detection, cashflow analysis,
+        screen failure analysis, and a negotiation memo synthesizer.
+      </p>
+      <div class="tags">
+        <span class="tag">FastAPI</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Claude API</span>
+        <span class="tag">Python</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Render</span>
+      </div>
     </div>
 
     <!-- SYSTEMS & APPS -->
@@ -272,6 +328,83 @@
       </p>
     </div>
 
+    <div class="project">
+      <h3>PTT Platform Integration Suite (RugGear)</h3>
+      <p>
+        Technical coordination and integration work across four push-to-talk platforms: Zello, Motorola Wave PTX,
+        TASSTA, and Mobile Tornado. Includes competitive analysis documents, Spanish-language sales presentations,
+        ANATEL homologation documentation, and partner escalation management for rugged device deployments.
+      </p>
+      <div class="tags">
+        <span class="tag">Android</span>
+        <span class="tag">PTT</span>
+        <span class="tag">Technical Writing</span>
+        <span class="tag">Spanish</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>OpenClaw Local AI Agent Stack</h3>
+      <p>
+        Built a local AI agent infrastructure on macOS using Grok and Kimi K2.5 via OpenRouter as primary/fallback
+        models. Integrated Gmail (via swaks), a Telegram bot, and Tailscale for secure remote access. Resolved
+        complex gateway pairing and cron job scheduling issues for autonomous task execution.
+      </p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">OpenRouter</span>
+        <span class="tag">Telegram API</span>
+        <span class="tag">Tailscale</span>
+        <span class="tag">macOS</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>Garden State Clinical Research — Clinic Website</h3>
+      <p>
+        Designed and deployed a clinic website with a fully automated CI/CD pipeline: VSCode → GitHub → Cloudflare
+        Pages. Zero-downtime deployments on every push.
+      </p>
+      <div class="tags">
+        <span class="tag">HTML/CSS</span>
+        <span class="tag">GitHub Actions</span>
+        <span class="tag">Cloudflare Pages</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>YH Attendance Tracker (Excel)</h3>
+      <p>
+        Built a multi-sheet Excel attendance tracking system for a Wednesday night youth program (YH) with
+        150-attendee growth targets. Includes leader accountability tracking, trend analysis charts, and a
+        three-phase growth action plan.
+      </p>
+      <div class="tags">
+        <span class="tag">Excel</span>
+        <span class="tag">Data Analysis</span>
+        <span class="tag">Automation</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>Clinic Check-In — Geofenced Employee Timesheet App</h3>
+      <p>
+        A live SaaS workforce management tool built for Integrity Clinical Research with three clinic locations
+        across Miami. Employees check in and out via mobile browser; Haversine geofencing (300m radius) validates
+        their physical location against clinic coordinates before logging the timestamp. Admin dashboard includes
+        KPI cards, a paginated attendance table, CSV export, payroll-period date splits (1st–15th / 16th–end of
+        month), and an Exceptions panel for out-of-range attempts. Device-level duplicate submission blocking and
+        server-side tamper-resistant timestamps. Packaged as a repeatable SaaS offering under JTI Miami LLC.
+      </p>
+      <div class="tags">
+        <span class="tag">Firebase</span>
+        <span class="tag">Geofencing</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">SaaS</span>
+        <span class="tag">Firebase Auth</span>
+      </div>
+    </div>
+
     <!-- RESUME -->
     <div class="resume-section">
       <h2>📄 Download My Resume</h2>
@@ -281,7 +414,7 @@
   </div>
 
   <footer>
-    &copy; 2025 Jose Quintero
+    &copy; 2026 Jose Quintero
   </footer>
 </body>
 </html>
